@@ -10,7 +10,7 @@ on:
 jobs:
   pre-commit:
     name: Run Pre-Commit
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, anotw-github-runner]
 
     steps:
       - name: Checkout Repository
