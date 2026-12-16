@@ -1,0 +1,4 @@
+# Custom labels of the anotw self-hosted runners, so actionlint accepts them in runs-on.
+self-hosted-runner:
+  labels:
+    - anotw-github-runner
